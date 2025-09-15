@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Handa Card Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Handa Card Game</h1>
+    <div id="game">
+        <div id="player-area">
+            <h2>Your Hand</h2>
+            <div id="player-hand" class="hand"></div>
+            <button id="play-btn" style="display:none;">Play Selected Cards</button>
+        </div>
+        <div id="play-area">
+            <h2>Play Area</h2>
+            <div id="table-cards" class="hand"></div>
+        </div>
+        <div id="enemy-area">
+            <h2>Computer Hand</h2>
+            <div id="enemy-hand" class="hand"></div>
+        </div>
+        <div id="controls">
+            <button id="restart-btn">Restart Game</button>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="handa.js"></script>
+</body>
+</html>
